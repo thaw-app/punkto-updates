@@ -1,0 +1,30 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Punkto</title>
+        <language>en</language>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 04 Dec 2026 08:28:10 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.0</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>Punkto hides the menu bar items you choose.</strong> Click its item to show them, click again to hide them, and right-click it to choose which apps hide.</li>
+<li><strong>The panel can list apps as icons,</strong> left to right in menu bar order like the menu bar itself. The button at the end of the Visible header switches between icons and the list.</li>
+<li><strong>The hidden apps can open from a bar below the menu bar.</strong> Turn on Punkto Bar in Settings, and a click on Punkto's item lists them there instead of putting them all back on the menu bar. Click one to open its menu.</li>
+<li><strong>The panel stays short.</strong> It opens on your apps. Settings, Privacy, and Links and Shortcuts each open as a page in place of the lists, and Back or Escape returns to them.</li>
+<li><strong>Punkto can do without a menu bar icon.</strong> Set Menu Bar Icon to None, and open Punkto again from Finder or Spotlight to reach the panel.</li>
+<li><strong>Other apps and Shortcuts can show and hide your apps.</strong> <code class="notranslate">punkto://toggle</code>, <code class="notranslate">punkto://show</code> and <code class="notranslate">punkto://hide</code> show or hide them, <code class="notranslate">punkto://bar</code> opens the Punkto Bar and <code class="notranslate">punkto://panel</code> the panel; the Links and Shortcuts page lists them to copy. Shortcuts, Spotlight and Siri get Show Hidden Apps, Hide Apps and Toggle Hidden Apps.</li>
+<li><strong>Privacy says what Punkto may read and what leaves your Mac.</strong> It shows whether Accessibility, the menu bar layout table and Control Center's app list are granted, with a button for any that isn't. Punkto goes online only to check for updates.</li>
+<li><strong>Granting access walks you through System Settings.</strong> A small guide under the Settings window lists the steps for your version of macOS, and says so once Punkto has access. On macOS 27.3 that's System &amp; App Protection Override, where you add Punkto yourself.</li>
+<li><strong>About Punkto has what a bug report needs.</strong> Copy Details copies the version, macOS and your setup, and Save Logs saves the last hour of Punkto's log to a file you can attach. A note says where bugs go: Punkto is built from Thaw's code and lives in Thaw's repository, so a bug fixed for one is fixed for both.</li>
+<li><strong>Punkto updates itself,</strong> checking automatically if you agree, or when you choose Check for Updates.</li>
+<li><strong>Only one copy of Punkto runs at a time.</strong> Open a second one, such as a test build, and it asks which copy to keep.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.0/Punkto_punkto-0.1.0.zip" length="8177019" type="application/octet-stream" sparkle:edSignature="VBkcEnYe0UZZ3JHttWuxqhgV+yhuoHBu/nWqiAE1yL6cUDBc6GgnRE9+6/Z/bZUY5xQBkVoiYk06fUPecR84Cg=="/>
+        </item>
+    </channel>
+</rss>
