@@ -4,6 +4,30 @@
         <title>Punkto</title>
         <language>en</language>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Sat, 05 Dec 2026 09:03:34 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.1</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>Full hiding can hide macOS's own items, such as Wi-Fi, the clock and Control Center.</strong> Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wlo2/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wlo2">@wlo2</a> in <a href="https://github.com/thaw-app/Thaw/issues/1772" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1772/hovercard">#1772</a>.</li>
+<li><strong>Other apps can show the Punkto Bar's list in its place.</strong> <code class="notranslate">punkto://get-items</code> lists the hidden items and <code class="notranslate">punkto://open-item</code> opens one.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>A hidden app whose icon shows up a little late no longer stays on the menu bar.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ChrisLauinger77/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ChrisLauinger77">@ChrisLauinger77</a> in <a href="https://github.com/thaw-app/Thaw/issues/1770" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1770/hovercard">#1770</a>.</li>
+<li><strong>Hide Again After no longer hides apps under the pointer, or with Full hiding under an open menu.</strong></li>
+<li><strong>An app opened from the Punkto Bar no longer stays on the menu bar after its menu closes.</strong></li>
+<li><strong>Moving an app in the panel no longer moves Punkto's own icon along with it.</strong></li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.1/Punkto_punkto-0.1.1.zip" length="8211187" type="application/octet-stream" sparkle:edSignature="SruAYmthzD0KgmsvdeEhN5PMDyut1HpNUCvrCWdThVw8Px4lzfUxqMxT7OB7mqDjM/sB5MwdUGR9QhTY+fZADA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.1/Punkto2-1.delta" sparkle:deltaFrom="1" length="563598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="epoHij4zCNubV+SYHl6S7SH9HUB2DdM4EkJUr6wQm7P21MtXAsKZNmAZorJAbVQ/yrVHIgyG32iSDlSBfuWhAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Fri, 04 Dec 2026 08:28:10 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.0</link>
@@ -23,7 +47,8 @@
 <li><strong>About Punkto has what a bug report needs.</strong> Copy Details copies the version, macOS and your setup, and Save Logs saves the last hour of Punkto's log to a file you can attach. A note says where bugs go: Punkto is built from Thaw's code and lives in Thaw's repository, so a bug fixed for one is fixed for both.</li>
 <li><strong>Punkto updates itself,</strong> checking automatically if you agree, or when you choose Check for Updates.</li>
 <li><strong>Only one copy of Punkto runs at a time.</strong> Open a second one, such as a test build, and it asks which copy to keep.</li>
-</ul>]]></description>
+</ul>
+]]></description>
             <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.0/Punkto_punkto-0.1.0.zip" length="8177019" type="application/octet-stream" sparkle:edSignature="VBkcEnYe0UZZ3JHttWuxqhgV+yhuoHBu/nWqiAE1yL6cUDBc6GgnRE9+6/Z/bZUY5xQBkVoiYk06fUPecR84Cg=="/>
         </item>
     </channel>
