@@ -4,6 +4,34 @@
         <title>Punkto</title>
         <language>en</language>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Sat, 12 Dec 2026 02:12:20 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.2</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>About now looks like Thaw's, and says which Thaw version Punkto is built on.</strong></li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>The panel's lists grow to the bottom of the screen before they scroll,</strong> so Hidden stays in reach when you have many apps. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jfexyz/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jfexyz">@jfexyz</a> in <a href="https://github.com/thaw-app/Thaw/issues/1855" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1855/hovercard">#1855</a>.</li>
+<li><strong>Buttons and links ease into their hover and press states, and supporting text gets darker with Increase Contrast,</strong> as in Thaw.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>With Full hiding, clicking the clock opens Notification Center,</strong> as in Thaw. Your hidden apps show for about a second while it opens. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/philipamour/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/philipamour">@philipamour</a> in <a href="https://github.com/thaw-app/Thaw/issues/1837" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1837/hovercard">#1837</a>.</li>
+<li><strong>macOS items that can't be hidden, such as Time Machine, are greyed out and say why,</strong> and dragging one into Hidden puts it back instead of doing nothing. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wlo2/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wlo2">@wlo2</a> in <a href="https://github.com/thaw-app/Thaw/issues/1791" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1791/hovercard">#1791</a>.</li>
+<li><strong>VoiceOver can now reach the Punkto Bar.</strong> VoiceOver starts on the first app when the bar opens, and reads each app the arrow keys move to.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto_punkto-0.1.2.zip" length="8028559" type="application/octet-stream" sparkle:edSignature="nHYtK5Rj8VIa/Q6Op47T+1V9tK13b37Kq1V2WbkJ7+DNWT5t8OVBKa3KEMhWBMXo/r4Ko9Q+DZypYz7VPWFqCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto3-2.delta" sparkle:deltaFrom="2" length="859306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bhes501OAuZbd9QHwQOi4r+uUSyEn+gzjTmdMfHWYWWiwNbiD9eB/ulQq5vx0iTG1SbOFMghlff4gQCIFSnPCg=="/>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto3-1.delta" sparkle:deltaFrom="1" length="948310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k+Otj8Aeugz8+/vzeJEzKedZQTgyOd+84xwU+aXQDSZcAJqMRc7tPpbZFtQyi0WFVHlBpair6nVcpcL/R178Dg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Sat, 05 Dec 2026 09:03:34 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.1</link>
@@ -21,7 +49,8 @@
 <li><strong>Hide Again After no longer hides apps under the pointer, or with Full hiding under an open menu.</strong></li>
 <li><strong>An app opened from the Punkto Bar no longer stays on the menu bar after its menu closes.</strong></li>
 <li><strong>Moving an app in the panel no longer moves Punkto's own icon along with it.</strong></li>
-</ul>]]></description>
+</ul>
+]]></description>
             <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.1/Punkto_punkto-0.1.1.zip" length="8211187" type="application/octet-stream" sparkle:edSignature="SruAYmthzD0KgmsvdeEhN5PMDyut1HpNUCvrCWdThVw8Px4lzfUxqMxT7OB7mqDjM/sB5MwdUGR9QhTY+fZADA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.1/Punkto2-1.delta" sparkle:deltaFrom="1" length="563598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="epoHij4zCNubV+SYHl6S7SH9HUB2DdM4EkJUr6wQm7P21MtXAsKZNmAZorJAbVQ/yrVHIgyG32iSDlSBfuWhAQ=="/>
