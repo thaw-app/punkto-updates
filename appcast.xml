@@ -4,6 +4,46 @@
         <title>Punkto</title>
         <language>en</language>
         <item>
+            <title>0.2.0</title>
+            <pubDate>Sun, 27 Dec 2026 00:27:24 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.2.0</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li><strong>Punkto can hide the System &amp; App Protection Override indicator with Native hiding.</strong></li>
+<li><strong>Settings has a switch that keeps that indicator hidden while apps use the override. It needs access to one file you pick, or Full Disk Access.</strong></li>
+<li><strong>The panel can open as a sidebar down the edge of the screen, and a pin keeps it open while you work in other apps.</strong></li>
+<li><strong>The sidebar looks like Thaw's: Visible and Hidden are glass cards you can fold, with Settings, More and the pin in a bar under them.</strong></li>
+<li><strong>Menu Bar Icon has a Chevron, which points left while apps are hidden and right while everything is on the bar.</strong></li>
+<li><strong>When a hidden app shows a badge on its Dock icon, such as unread messages, a dot appears on Punkto's icon, and the bar and the panel show the badge on that app.</strong></li>
+<li><strong>The panel tells you when Punkto runs from outside the Applications folder, where macOS can leave its icon off the menu bar.</strong></li>
+<li><strong>A note in the panel and a link in Privacy open a page on the website that lists what Punkto can access.</strong></li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>The panel uses the same glass as Control Center, and its text turns light or dark with the menu bar.</strong></li>
+<li><strong>The bar eases in from where you opened it and closes back the way it came, as in Thaw.</strong></li>
+<li><strong>A new install hides with Native on every macOS 27 version, and if you're updating, Punkto keeps the hiding method you had.</strong></li>
+<li><strong>Copy Details and Save Logs now check whether Thaw is running and which permissions Punkto has</strong> each time you use them. The report distinguishes limited Accessibility access from none and lists Menu Bar Layout and Control Center app list access separately. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/rodrigomcps/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/rodrigomcps">@rodrigomcps</a>.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Punkto does less background work when you return to it or change settings unrelated to Full hiding.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pybash1/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pybash1">@pybash1</a>.</li>
+<li><strong>Punkto hides apps again on macOS 27.4, which no longer allows the Full hiding method: Punkto uses Native there, and Full will be removed in a later version.</strong></li>
+<li><strong>Turning off Accessibility for Punkto while it is running no longer blocks your keyboard and mouse</strong> with Full hiding. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/arcaartem/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/arcaartem">@arcaartem</a>.</li>
+<li><strong>An app that runs in two copies, such as one for its settings, opens from the Punkto Bar.</strong></li>
+<li><strong>A pinned panel shows Accessibility as granted soon after you allow it from Punkto.</strong></li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto_punkto-0.2.0.zip" length="8672964" type="application/octet-stream" sparkle:edSignature="ufqQJHrrDkPQOIajcnxgthV4shMroQIt0RQ5yPkZQjhufkpcnBXjiI+ioaiqLj0xNUAdBHIXhSWNkluMHk+cAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-3.delta" sparkle:deltaFrom="3" length="2090330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YC++++TawGgXaEf+yi0rrVMAcMuDzNvISong4s9RUuFHoa6VEWYY5u2G0W61+R8SE2V2UmxB/MNHT5Z+sm5yDQ=="/>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-2.delta" sparkle:deltaFrom="2" length="2233874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jti6pVbHKyyi+ffvcWF+E+2FBwg/ImsSwn6SHceg6zHXACiLpBlzjiMZpPDDsOIEHUgPoIk4WBR2zYCfcfezAg=="/>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-1.delta" sparkle:deltaFrom="1" length="2290218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xy6itgJxFH/pnmI3tzScUUUXLRJ2Y2G8UYIeH/Ey3Pv0GOnKG5CloAS+p7IL2TTGfYMEIuJJAsPKRMfI6s70Bg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.2</title>
             <pubDate>Sat, 12 Dec 2026 02:12:20 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.2</link>
@@ -24,7 +64,8 @@
 <li><strong>With Full hiding, clicking the clock opens Notification Center,</strong> as in Thaw. Your hidden apps show for about a second while it opens. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/philipamour/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/philipamour">@philipamour</a> in <a href="https://github.com/thaw-app/Thaw/issues/1837" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1837/hovercard">#1837</a>.</li>
 <li><strong>macOS items that can't be hidden, such as Time Machine, are greyed out and say why,</strong> and dragging one into Hidden puts it back instead of doing nothing. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wlo2/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wlo2">@wlo2</a> in <a href="https://github.com/thaw-app/Thaw/issues/1791" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1791/hovercard">#1791</a>.</li>
 <li><strong>VoiceOver can now reach the Punkto Bar.</strong> VoiceOver starts on the first app when the bar opens, and reads each app the arrow keys move to.</li>
-</ul>]]></description>
+</ul>
+]]></description>
             <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto_punkto-0.1.2.zip" length="8028559" type="application/octet-stream" sparkle:edSignature="nHYtK5Rj8VIa/Q6Op47T+1V9tK13b37Kq1V2WbkJ7+DNWT5t8OVBKa3KEMhWBMXo/r4Ko9Q+DZypYz7VPWFqCA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto3-2.delta" sparkle:deltaFrom="2" length="859306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bhes501OAuZbd9QHwQOi4r+uUSyEn+gzjTmdMfHWYWWiwNbiD9eB/ulQq5vx0iTG1SbOFMghlff4gQCIFSnPCg=="/>
@@ -55,30 +96,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.1/Punkto2-1.delta" sparkle:deltaFrom="1" length="563598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="epoHij4zCNubV+SYHl6S7SH9HUB2DdM4EkJUr6wQm7P21MtXAsKZNmAZorJAbVQ/yrVHIgyG32iSDlSBfuWhAQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 04 Dec 2026 08:28:10 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.0</link>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><strong>Punkto hides the menu bar items you choose.</strong> Click its item to show them, click again to hide them, and right-click it to choose which apps hide.</li>
-<li><strong>The panel can list apps as icons,</strong> left to right in menu bar order like the menu bar itself. The button at the end of the Visible header switches between icons and the list.</li>
-<li><strong>The hidden apps can open from a bar below the menu bar.</strong> Turn on Punkto Bar in Settings, and a click on Punkto's item lists them there instead of putting them all back on the menu bar. Click one to open its menu.</li>
-<li><strong>The panel stays short.</strong> It opens on your apps. Settings, Privacy, and Links and Shortcuts each open as a page in place of the lists, and Back or Escape returns to them.</li>
-<li><strong>Punkto can do without a menu bar icon.</strong> Set Menu Bar Icon to None, and open Punkto again from Finder or Spotlight to reach the panel.</li>
-<li><strong>Other apps and Shortcuts can show and hide your apps.</strong> <code class="notranslate">punkto://toggle</code>, <code class="notranslate">punkto://show</code> and <code class="notranslate">punkto://hide</code> show or hide them, <code class="notranslate">punkto://bar</code> opens the Punkto Bar and <code class="notranslate">punkto://panel</code> the panel; the Links and Shortcuts page lists them to copy. Shortcuts, Spotlight and Siri get Show Hidden Apps, Hide Apps and Toggle Hidden Apps.</li>
-<li><strong>Privacy says what Punkto may read and what leaves your Mac.</strong> It shows whether Accessibility, the menu bar layout table and Control Center's app list are granted, with a button for any that isn't. Punkto goes online only to check for updates.</li>
-<li><strong>Granting access walks you through System Settings.</strong> A small guide under the Settings window lists the steps for your version of macOS, and says so once Punkto has access. On macOS 27.3 that's System &amp; App Protection Override, where you add Punkto yourself.</li>
-<li><strong>About Punkto has what a bug report needs.</strong> Copy Details copies the version, macOS and your setup, and Save Logs saves the last hour of Punkto's log to a file you can attach. A note says where bugs go: Punkto is built from Thaw's code and lives in Thaw's repository, so a bug fixed for one is fixed for both.</li>
-<li><strong>Punkto updates itself,</strong> checking automatically if you agree, or when you choose Check for Updates.</li>
-<li><strong>Only one copy of Punkto runs at a time.</strong> Open a second one, such as a test build, and it asks which copy to keep.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.0/Punkto_punkto-0.1.0.zip" length="8177019" type="application/octet-stream" sparkle:edSignature="VBkcEnYe0UZZ3JHttWuxqhgV+yhuoHBu/nWqiAE1yL6cUDBc6GgnRE9+6/Z/bZUY5xQBkVoiYk06fUPecR84Cg=="/>
         </item>
     </channel>
 </rss>
