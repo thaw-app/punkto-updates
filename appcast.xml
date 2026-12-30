@@ -4,6 +4,25 @@
         <title>Punkto</title>
         <language>en</language>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Wed, 30 Dec 2026 04:49:13 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.2.2</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Apps that are slow to open their menu or window, such as kDrive, get more time before Punkto hides them again. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Jhatchi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Jhatchi">@Jhatchi</a> in <a href="https://github.com/thaw-app/Thaw/issues/2063" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/2063/hovercard">#2063</a>.</li>
+<li>With Native hiding, the panel no longer says it couldn't change the app switches when only some apps can't be hidden. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nonocutt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nonocutt">@nonocutt</a> in <a href="https://github.com/thaw-app/Thaw/issues/1875" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1875/hovercard">#1875</a>.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.2/Punkto_punkto-0.2.2.zip" length="8727703" type="application/octet-stream" sparkle:edSignature="YATcFYQWnmA9zxVcEfskEbt7824ElO/2CQeSF4cbFDXC1EK21nFOqF3iuH0s0GacPRNmkeu3CGDt5JazTqk+Aw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.2/Punkto6-5.delta" sparkle:deltaFrom="5" length="826398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y6LZth5FuUwC4a1jCWx9rc058Lny4DE+yPeb+tI/mAWECZPrFCl+fPFYl75cMEil22jB3IWU6D0vxn+Qndy6CA=="/>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.2/Punkto6-4.delta" sparkle:deltaFrom="4" length="979562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T4CBW/73yTLWD7VK6MjuyZoInJwm9GcBunITDwEf6HhdAIez87/zwMb1EXawt5hZ6KGDWJeZAsk87x/07PvWDQ=="/>
+                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.2/Punkto6-3.delta" sparkle:deltaFrom="3" length="2227894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G0gOALAoIuvnBuDHhmhl4EPL9hARvczPctJqTAztDvZGmaWH6lJlabAQZNVbKsOhl3rqLITpDgOZ0/sCWVbOBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Mon, 28 Dec 2026 22:00:51 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.2.1</link>
@@ -23,7 +42,8 @@
 <li>Apps open from the Punkto Bar again when Punkto can't hide one of the apps you chose.</li>
 <li>With the order engine on, Punkto refreshes the menu bar layout after revealing hidden items. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pybash1/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pybash1">@pybash1</a>.</li>
 <li>With the order engine on, quitting Punkto just after dragging a menu bar item no longer saves the order while hidden items are coming back. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pybash1/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pybash1">@pybash1</a>.</li>
-</ul>]]></description>
+</ul>
+]]></description>
             <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.1/Punkto_punkto-0.2.1.zip" length="8684238" type="application/octet-stream" sparkle:edSignature="3iJINPV8Dd9jBllLzk5MmkCTCNNRDoJhspzTe//SCj56U7xZcSzihkeynl2Jb5v2txw7DvgW0KY5LqSp0fu/Ag=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.1/Punkto5-4.delta" sparkle:deltaFrom="4" length="637730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c2XJ1D6bGuC68gB+579zOCGlL9BEeXOsDgl0G+aKkvJQfpq3c03PdiKzDelZCrabMopvERvxOeIsbiC3GtB8BA=="/>
@@ -70,35 +90,6 @@
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-3.delta" sparkle:deltaFrom="3" length="2090330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YC++++TawGgXaEf+yi0rrVMAcMuDzNvISong4s9RUuFHoa6VEWYY5u2G0W61+R8SE2V2UmxB/MNHT5Z+sm5yDQ=="/>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-2.delta" sparkle:deltaFrom="2" length="2233874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jti6pVbHKyyi+ffvcWF+E+2FBwg/ImsSwn6SHceg6zHXACiLpBlzjiMZpPDDsOIEHUgPoIk4WBR2zYCfcfezAg=="/>
                 <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.2.0/Punkto4-1.delta" sparkle:deltaFrom="1" length="2290218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xy6itgJxFH/pnmI3tzScUUUXLRJ2Y2G8UYIeH/Ey3Pv0GOnKG5CloAS+p7IL2TTGfYMEIuJJAsPKRMfI6s70Bg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.2</title>
-            <pubDate>Sat, 12 Dec 2026 02:12:20 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.2</link>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>New</h3>
-<ul>
-<li><strong>About now looks like Thaw's, and says which Thaw version Punkto is built on.</strong></li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><strong>The panel's lists grow to the bottom of the screen before they scroll,</strong> so Hidden stays in reach when you have many apps. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jfexyz/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jfexyz">@jfexyz</a> in <a href="https://github.com/thaw-app/Thaw/issues/1855" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1855/hovercard">#1855</a>.</li>
-<li><strong>Buttons and links ease into their hover and press states, and supporting text gets darker with Increase Contrast,</strong> as in Thaw.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li><strong>With Full hiding, clicking the clock opens Notification Center,</strong> as in Thaw. Your hidden apps show for about a second while it opens. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/philipamour/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/philipamour">@philipamour</a> in <a href="https://github.com/thaw-app/Thaw/issues/1837" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1837/hovercard">#1837</a>.</li>
-<li><strong>macOS items that can't be hidden, such as Time Machine, are greyed out and say why,</strong> and dragging one into Hidden puts it back instead of doing nothing. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wlo2/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wlo2">@wlo2</a> in <a href="https://github.com/thaw-app/Thaw/issues/1791" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1791/hovercard">#1791</a>.</li>
-<li><strong>VoiceOver can now reach the Punkto Bar.</strong> VoiceOver starts on the first app when the bar opens, and reads each app the arrow keys move to.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto_punkto-0.1.2.zip" length="8028559" type="application/octet-stream" sparkle:edSignature="nHYtK5Rj8VIa/Q6Op47T+1V9tK13b37Kq1V2WbkJ7+DNWT5t8OVBKa3KEMhWBMXo/r4Ko9Q+DZypYz7VPWFqCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto3-2.delta" sparkle:deltaFrom="2" length="859306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bhes501OAuZbd9QHwQOi4r+uUSyEn+gzjTmdMfHWYWWiwNbiD9eB/ulQq5vx0iTG1SbOFMghlff4gQCIFSnPCg=="/>
-                <enclosure url="https://github.com/thaw-app/punkto-updates/releases/download/punkto-0.1.2/Punkto3-1.delta" sparkle:deltaFrom="1" length="948310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k+Otj8Aeugz8+/vzeJEzKedZQTgyOd+84xwU+aXQDSZcAJqMRc7tPpbZFtQyi0WFVHlBpair6nVcpcL/R178Dg=="/>
             </sparkle:deltas>
         </item>
     </channel>
